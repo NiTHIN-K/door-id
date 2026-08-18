@@ -1,0 +1,2 @@
+id,pickup_address1,pickup_address2,pickup_city,pickup_state,pickup_zip,delivery_address1,delivery_address2,delivery_city,delivery_state,delivery_zip
+sample-001,100 Example Avenue,,Sampletown,ST,00000,200 Demo Road,Suite 4,Placeholder,ST,00000
